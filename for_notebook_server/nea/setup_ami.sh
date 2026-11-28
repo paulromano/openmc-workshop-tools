@@ -54,7 +54,7 @@ packages=(build-essential gcc g++ gfortran cmake git curl ca-certificates
     "python$PYTHON_VERSION" "python$PYTHON_VERSION-venv" "python$PYTHON_VERSION-dev"
     pkg-config autoconf automake libtool m4 patch patchelf xz-utils
     libpng-dev libpugixml-dev libfmt-dev libeigen3-dev libnetcdf-dev
-    libtbb-dev libembree-dev zlib1g-dev libcurl4-openssl-dev
+    libtbb-dev libembree-dev zlib1g-dev libcurl4-openssl-dev zip
     libgl1 libegl1 libegl-mesa0 libgl1-mesa-dri libopengl0 libxrender1 libxext6 fonts-dejavu-core)
 if [[ $OPENMC_USE_MPI == ON ]]; then
     packages+=(mpich libmpich-dev libhdf5-mpich-dev)
